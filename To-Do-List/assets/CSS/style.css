@@ -1,0 +1,65 @@
+@keyframes glassFade {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+body {
+    background: linear-gradient(135deg, #76d5ff, #9b8df2);
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+}
+
+.todo-item {
+    background: rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(12px);
+    border-radius: 14px;
+    padding: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+    color: #fff;
+    animation: glassFade 0.35s ease-in-out;
+    transition: transform .2s ease, box-shadow .3s ease;
+}
+
+.todo-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(255, 255, 255, .25);
+}
+
+.todo-text {
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: .4px;
+}
+
+.empty-state {
+    text-align: center;
+    color: white;
+    animation: glassFade .4s ease-in-out;
+}
+
+.empty-icon {
+    font-size: 3rem;
+}
+
+.badge-high {
+    background: rgba(255, 77, 77, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+.badge-medium {
+    background: rgba(255, 193, 7, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+.badge-low {
+    background: rgba(33, 150, 243, 0.6);
+    backdrop-filter: blur(4px);
+}
